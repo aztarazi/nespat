@@ -1,0 +1,8 @@
+*.xcodeproj
+build/
+DerivedData/
+xcuserdata/
+.DS_Store
+App/Info.plist
+Control/Info.plist
+Control/Control.entitlements
